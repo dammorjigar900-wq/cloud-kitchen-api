@@ -1,0 +1,8 @@
+{
+  "name": "@ckn/shared",
+  "version": "1.0.0",
+  "description": "Single source of truth for form/payload validation, used by the API and by any client form.",
+  "main": "src/index.js",
+  "license": "UNLICENSED",
+  "dependencies": { "zod": "^3.23.8" }
+}

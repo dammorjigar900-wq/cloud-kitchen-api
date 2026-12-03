@@ -1,0 +1,14 @@
+{
+  "name": "cloud-kitchen-network",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "start": "npm run start -w @ckn/api",
+    "dev": "npm run dev -w @ckn/api",
+    "test": "npm test -w @ckn/api",
+    "seed": "npm run seed -w @ckn/api",
+    "job:low-stock": "npm run job:low-stock -w @ckn/api"
+  },
+  "engines": { "node": ">=18" }
+}
